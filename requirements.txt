@@ -1,0 +1,8 @@
+```txt id="pr3j3q"
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+pickle-mixin
